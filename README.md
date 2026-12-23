@@ -4,4 +4,4 @@
 
 # Morse-Code
 
-`main.ts` writes one Wi-Fi word plus a short note. MIT.
+`main.ts` writes one Wi-Fi-speed word with a short note. MIT.
